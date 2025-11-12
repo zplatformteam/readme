@@ -1,3 +1,5 @@
+![Github stats](https://github-readme-stats.vercel.app/api?username=zplatformteam)
+
 🚀 Z Platform
 
 Smart Tools for Work, Networking & Productivity
